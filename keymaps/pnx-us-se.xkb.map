@@ -1,0 +1,17 @@
+
+# Swedish characters
+
+plain keycode 26 = bracketleft
+shift keycode 26 = braceleft
+alt keycode 26 = aring
+shift alt keycode 26 = Aring
+
+plain keycode 39 = semicolon
+shift keycode 39 = colon
+alt keycode 39 = odiaeresis
+shift alt keycode 39 = Odiaeresis
+
+plain keycode 40 = apostrophe
+shift keycode 40 = quotedbl
+alt keycode 40 = adiaeresis
+shift alt keycode 40 = Adiaeresis
