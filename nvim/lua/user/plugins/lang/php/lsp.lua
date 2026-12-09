@@ -1,12 +1,12 @@
 
 local servers = {
-    laravel_ls = {
-        mason = false,
-        cmd = { "/home/pnx/code/go/laravel-ls/start.sh", "--log-level", "trace" }
-    },
-    phpactor = require 'user.plugins.lang.php.lsp.phpactor',
-    -- Use intelephense as main server.
-    intelephense = require 'user.plugins.lang.php.lsp.intelephense',
+    -- phpactor = require 'user.plugins.lang.php.lsp.phpactor',
+    -- intelephense = require 'user.plugins.lang.php.lsp.intelephense',
+    -- phpantom_lsp = require 'user.plugins.lang.php.lsp.phpantom',
+    -- laravel_ls = require 'user.plugins.lang.php.lsp.larvel-ls',
+    devsense = require 'user.plugins.lang.php.lsp.devsense',
+    -- php_lsp = require 'user.plugins.lang.php.lsp.php-lsp',
+    php_tmpl = require 'user.plugins.lang.php.lsp.php-tmpl',
 }
 
 return {
